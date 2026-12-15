@@ -16,9 +16,9 @@
 		"pnpm:resolve": "node scripts/resolve-pnpm-version.mjs"
 	},
 	"dependencies": {
-		"@navikt/aksel-icons": "8.23.2",
-		"@navikt/ds-css": "8.23.2",
-		"@navikt/ds-react": "8.23.2",
+		"@navikt/aksel-icons": "8.24.0",
+		"@navikt/ds-css": "8.24.0",
+		"@navikt/ds-react": "8.24.0",
 		"axios": "1.22.0",
 		"react": "19.3.1",
 		"react-dom": "19.3.1",
@@ -28,7 +28,7 @@
 	"devDependencies": {
 		"@biomejs/biome": "2.6.9",
 		"@axe-core/playwright": "4.14.1",
-		"@navikt/aksel-stylelint": "8.23.2",
+		"@navikt/aksel-stylelint": "8.24.0",
 		"@playwright/test": "1.65.2",
 		"@types/node": "26.6.11",
 		"@types/react": "19.3.3",
